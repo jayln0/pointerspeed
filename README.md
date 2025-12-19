@@ -1,0 +1,1 @@
+set pointer speed quickly
